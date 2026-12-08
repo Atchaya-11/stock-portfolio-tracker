@@ -1,46 +1,41 @@
-Stock Portfolio Performance Tracker
+Stock Portfolio Tracker
 
-About the Project
-
-A Python-based application that helps users track their stock investments and calculate portfolio performance.
+A Python-based Stock Portfolio Tracker that helps users track their stock investments and calculate profit or loss.
 
 Features
 
-- Add multiple stocks
-- Enter stock name, buy price, quantity and current price
-- Calculate total investment
-- Calculate current portfolio value
-- Calculate profit or loss
-- Calculate overall profit percentage
-- Store stock details in CSV files
-- Validate user inputs
+- S&P 500 stock dataset integration
+- Stock ticker validation
+- Company name display
+- Live stock price fetching using Yahoo Finance
+- Investment and current value calculation
+- Profit and loss percentage calculation
+- Portfolio summary generation
+- CSV file storage
 
 Technologies Used
 
 - Python
 - CSV
+- yfinance API
+- Git and GitHub
+
+Installation
+
+Install the required library:
+
+pip install yfinance
 
 How to Run
 
-1. Install Python.
-2. Open the project folder in VS Code.
-3. Open the terminal.
-4. Run:
-
 python portfolio.py
 
-Project Files
+Enter the stock ticker, buy price, and quantity. The application fetches the latest available stock price and calculates your portfolio performance.
 
-- portfolio.py – Main Python program
-- stocks.csv – Stock data
-- portfolio_summary.csv – Portfolio summary output
+Output
 
-Future Improvements
-
-- Live stock market data
-- Graphical dashboard
-- Stock performance charts
+The portfolio summary is saved in "portfolio_summary.csv".
 
 Author
 
-Student Developer
+Student Project – Stock Portfolio Tracker
